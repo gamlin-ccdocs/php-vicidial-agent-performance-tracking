@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/vicidial-agent-performance-tracking",
+    "description": "VICIdial Agent Performance Tracking",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "agent",
+        "performance",
+        "tracking"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-agent-performance-tracking/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialAgentPerformanceTracking\\": "src/"
+        }
+    }
+}
